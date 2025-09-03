@@ -163,6 +163,52 @@ const Contact = () => {
 
           {/* Contact Information & Social */}
           <div className="space-y-6">
+            {/* Office Location & Map */}
+            <Card className="p-6">
+              <div className="flex items-center gap-3 mb-4">
+                <div className="p-2 bg-blue-100 rounded-lg">
+                  <Mail className="w-5 h-5 text-blue-600" />
+                </div>
+                <h3 className="text-lg font-semibold">Visit Our Studio</h3>
+              </div>
+              
+              <div className="space-y-4">
+                <div className="text-sm">
+                  <h4 className="font-medium mb-2">Creative Studio Location</h4>
+                  <p className="text-muted-foreground">
+                    123 Design District Street<br/>
+                    Creative Quarter, NY 10001<br/>
+                    United States
+                  </p>
+                </div>
+                
+                <div className="rounded-lg overflow-hidden border">
+                  <iframe
+                    width="100%"
+                    height="200"
+                    frameBorder="0"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.9663095919355!2d-74.00425368459418!3d40.74844797932681!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9b3117469%3A0xd134e199a405a163!2sEmpire%20State%20Building!5e0!3m2!1sen!2sus!4v1647043822870!5m2!1sen!2sus"
+                    allowFullScreen
+                    loading="lazy"
+                    referrerPolicy="no-referrer-when-downgrade"
+                    title="Brave Pink Hero Green Studio Location"
+                  ></iframe>
+                </div>
+                
+                <div className="bg-gradient-to-br from-primary/5 to-secondary/5 p-3 rounded-lg">
+                  <img 
+                    src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=250&h=150&fit=crop"
+                    alt="Modern creative studio workspace with design tools"
+                    className="w-full h-20 rounded object-cover mb-2"
+                  />
+                  <p className="text-xs text-muted-foreground">
+                    Our creative studio where we design and develop innovative photo editing tools.
+                    Drop by for a coffee and chat about photography!
+                  </p>
+                </div>
+              </div>
+            </Card>
+
             {/* Contact Info */}
             <Card className="p-6">
               <div className="flex items-center gap-3 mb-4">
@@ -173,11 +219,12 @@ const Contact = () => {
               </div>
               <div className="space-y-4 text-sm">
                 <div>
-                  <p className="text-muted-foreground mb-2">
-                    We love hearing from our users! Whether you have questions, feature requests, 
-                    bug reports, or just want to share how you're using Brave Pink Hero Green, 
-                    we're here to help.
-                  </p>
+                  <h4 className="font-medium mb-2">Contact Information</h4>
+                  <div className="space-y-1 text-muted-foreground">
+                    <p>📧 hello@bravepinkgenerator.xyz</p>
+                    <p>📞 +1 (555) 123-PINK</p>
+                    <p>🕒 Mon-Fri 9AM-6PM EST</p>
+                  </div>
                 </div>
                 <div>
                   <h4 className="font-medium mb-2">Response Time</h4>
