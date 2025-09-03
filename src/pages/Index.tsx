@@ -9,7 +9,7 @@ import { ColorToggle } from "@/components/ColorToggle";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
-import { Menu, X, Info, Mail, Shield, FileText, BookOpen, HelpCircle } from "lucide-react";
+import { Menu, X, Info, Mail, Shield, FileText, BookOpen, HelpCircle, Image } from "lucide-react";
 
 interface ProcessedImage {
   url: string;
@@ -112,6 +112,13 @@ const Index = () => {
             {/* Desktop Navigation */}
             <div className="hidden md:flex items-center space-x-6">
               <Link 
+                to="/gallery" 
+                className="text-muted-foreground hover:text-foreground transition-colors flex items-center gap-2"
+              >
+                <Image className="w-4 h-4" />
+                Gallery
+              </Link>
+              <Link 
                 to="/blog" 
                 className="text-muted-foreground hover:text-foreground transition-colors flex items-center gap-2"
               >
@@ -131,13 +138,6 @@ const Index = () => {
               >
                 <Mail className="w-4 h-4" />
                 Contact
-              </Link>
-              <Link 
-                to="/privacy" 
-                className="text-muted-foreground hover:text-foreground transition-colors flex items-center gap-2"
-              >
-                <Shield className="w-4 h-4" />
-                Privacy
               </Link>
               <Link 
                 to="/help" 
@@ -162,6 +162,14 @@ const Index = () => {
           {/* Mobile Navigation */}
           {isMobileMenuOpen && (
             <div className="md:hidden border-t border-border/40 py-4 space-y-3">
+              <Link 
+                to="/gallery" 
+                className="flex items-center gap-3 px-2 py-2 text-muted-foreground hover:text-foreground transition-colors"
+                onClick={() => setIsMobileMenuOpen(false)}
+              >
+                <Image className="w-4 h-4" />
+                Gallery
+              </Link>
               <Link 
                 to="/blog" 
                 className="flex items-center gap-3 px-2 py-2 text-muted-foreground hover:text-foreground transition-colors"
@@ -301,6 +309,12 @@ const Index = () => {
 
             {/* Footer Links */}
             <div className="flex flex-wrap justify-center gap-4 sm:gap-6 text-xs">
+              <Link 
+                to="/gallery" 
+                className="text-muted-foreground hover:text-primary transition-colors"
+              >
+                Gallery
+              </Link>
               <Link 
                 to="/blog" 
                 className="text-muted-foreground hover:text-primary transition-colors"
