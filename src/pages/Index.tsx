@@ -7,6 +7,9 @@ import { ActionsBar } from "@/components/ActionsBar";
 import { ReverseToggle } from "@/components/ReverseToggle";
 import { ColorToggle } from "@/components/ColorToggle";
 import { Card } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import { Link } from "react-router-dom";
+import { Menu, X, Info, Mail, Shield, FileText } from "lucide-react";
 
 interface ProcessedImage {
   url: string;
@@ -21,6 +24,7 @@ const Index = () => {
   const [error, setError] = useState<string | null>(null);
   const [isReversed, setIsReversed] = useState(false);
   const [useClassicColors, setUseClassicColors] = useState(false);
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   
   // Debounce the controls to prevent excessive processing
   const [debouncedIsReversed] = useDebounce(isReversed, 200);
@@ -96,6 +100,91 @@ const Index = () => {
 
   return (
     <div className="min-h-screen bg-gradient-surface pb-safe">
+      {/* Navigation */}
+      <nav className="border-b border-border/40 bg-background/95 backdrop-blur-sm sticky top-0 z-50">
+        <div className="container mx-auto px-4 max-w-4xl">
+          <div className="flex items-center justify-between h-16">
+            {/* Logo */}
+            <Link to="/" className="font-bold text-lg bg-gradient-duotone bg-clip-text text-transparent">
+              Brave Pink Hero Green
+            </Link>
+
+            {/* Desktop Navigation */}
+            <div className="hidden md:flex items-center space-x-6">
+              <Link 
+                to="/about" 
+                className="text-muted-foreground hover:text-foreground transition-colors flex items-center gap-2"
+              >
+                <Info className="w-4 h-4" />
+                About
+              </Link>
+              <Link 
+                to="/contact" 
+                className="text-muted-foreground hover:text-foreground transition-colors flex items-center gap-2"
+              >
+                <Mail className="w-4 h-4" />
+                Contact
+              </Link>
+              <Link 
+                to="/privacy" 
+                className="text-muted-foreground hover:text-foreground transition-colors flex items-center gap-2"
+              >
+                <Shield className="w-4 h-4" />
+                Privacy
+              </Link>
+            </div>
+
+            {/* Mobile Menu Button */}
+            <Button
+              variant="ghost"
+              size="sm"
+              className="md:hidden"
+              onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+            >
+              {isMobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
+            </Button>
+          </div>
+
+          {/* Mobile Navigation */}
+          {isMobileMenuOpen && (
+            <div className="md:hidden border-t border-border/40 py-4 space-y-3">
+              <Link 
+                to="/about" 
+                className="flex items-center gap-3 px-2 py-2 text-muted-foreground hover:text-foreground transition-colors"
+                onClick={() => setIsMobileMenuOpen(false)}
+              >
+                <Info className="w-4 h-4" />
+                About
+              </Link>
+              <Link 
+                to="/contact" 
+                className="flex items-center gap-3 px-2 py-2 text-muted-foreground hover:text-foreground transition-colors"
+                onClick={() => setIsMobileMenuOpen(false)}
+              >
+                <Mail className="w-4 h-4" />
+                Contact
+              </Link>
+              <Link 
+                to="/privacy" 
+                className="flex items-center gap-3 px-2 py-2 text-muted-foreground hover:text-foreground transition-colors"
+                onClick={() => setIsMobileMenuOpen(false)}
+              >
+                <Shield className="w-4 h-4" />
+                Privacy
+              </Link>
+              <Link 
+                to="/terms" 
+                className="flex items-center gap-3 px-2 py-2 text-muted-foreground hover:text-foreground transition-colors"
+                onClick={() => setIsMobileMenuOpen(false)}
+              >
+                <FileText className="w-4 h-4" />
+                Terms
+              </Link>
+            </div>
+          )}
+        </div>
+      </nav>
+
       <div className="container mx-auto px-4 py-4 sm:py-8 max-w-4xl">
         {/* Header */}
         <header className="text-center mb-6 sm:mb-12">
@@ -169,19 +258,63 @@ const Index = () => {
 
         {/* Footer */}
         <footer className="text-center mt-8 sm:mt-16 pt-8 border-t border-border px-2">
-          <p className="text-sm text-muted-foreground">
-            All processing happens locally in your browser. Your photos never leave your device.
-          </p>
-          <p className="text-xs text-muted-foreground/70 mt-2">
-            developed by <a 
-              href="https://instagram.com/marjono__" 
-              target="_blank" 
-              rel="noopener noreferrer"
-              className="text-primary hover:text-primary/80 transition-colors underline"
-            >
-              marjono
-            </a>
-          </p>
+          <div className="max-w-2xl mx-auto space-y-6">
+            {/* Main Footer Content */}
+            <div>
+              <p className="text-sm text-muted-foreground mb-4">
+                All processing happens locally in your browser. Your photos never leave your device.
+              </p>
+              <p className="text-xs text-muted-foreground/70">
+                A free, privacy-first duotone photo editor for creative minds.
+              </p>
+            </div>
+
+            {/* Footer Links */}
+            <div className="flex flex-wrap justify-center gap-4 sm:gap-6 text-xs">
+              <Link 
+                to="/about" 
+                className="text-muted-foreground hover:text-primary transition-colors"
+              >
+                About Us
+              </Link>
+              <Link 
+                to="/contact" 
+                className="text-muted-foreground hover:text-primary transition-colors"
+              >
+                Contact
+              </Link>
+              <Link 
+                to="/privacy" 
+                className="text-muted-foreground hover:text-primary transition-colors"
+              >
+                Privacy Policy
+              </Link>
+              <Link 
+                to="/terms" 
+                className="text-muted-foreground hover:text-primary transition-colors"
+              >
+                Terms of Service
+              </Link>
+            </div>
+
+            {/* Developer Credit */}
+            <div className="border-t border-border/50 pt-4">
+              <p className="text-xs text-muted-foreground/70">
+                Developed with ❤️ by{" "}
+                <a 
+                  href="https://instagram.com/marjono__" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="text-primary hover:text-primary/80 transition-colors underline"
+                >
+                  @marjono__
+                </a>
+              </p>
+              <p className="text-xs text-muted-foreground/50 mt-1">
+                © {new Date().getFullYear()} Brave Pink Hero Green. All rights reserved.
+              </p>
+            </div>
+          </div>
         </footer>
         
         {/* Mobile spacer to prevent sticky download from covering footer */}

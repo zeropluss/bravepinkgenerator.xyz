@@ -1,0 +1,8 @@
+# AdSense
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+
+# This ads.txt file is ready for Google AdSense
+# Replace 'pub-0000000000000000' with your actual AdSense publisher ID when you get approved
+
+# This file helps prevent unauthorized inventory sales
+# It should be placed at: https://bravepinkgenerator.xyz/ads.txt
