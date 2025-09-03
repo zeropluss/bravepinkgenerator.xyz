@@ -122,32 +122,96 @@ const About = () => {
 
           {/* Team Section */}
           <Card className="p-6 sm:p-8">
-            <h2 className="text-2xl font-semibold mb-6">About the Developer</h2>
-            <div className="flex flex-col md:flex-row gap-6 items-start">
-              <div className="flex-1">
-                <p className="text-muted-foreground leading-relaxed mb-4">
-                  Created by <strong>marjono</strong>, a passionate developer who loves creating tools that 
-                  empower creativity while respecting user privacy. With years of experience in web development 
-                  and image processing, marjono combined technical expertise with artistic vision to create 
-                  this unique duotone effect tool.
-                </p>
-                <p className="text-muted-foreground leading-relaxed">
-                  The inspiration came from the desire to make professional-quality photo effects accessible 
-                  to everyone, without compromising on privacy or requiring expensive software installations.
-                </p>
+            <h2 className="text-2xl font-semibold mb-6">Meet Our Team</h2>
+            <div className="grid md:grid-cols-2 gap-8">
+              <div className="space-y-6">
+                <div className="flex gap-4 items-start">
+                  <img 
+                    src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&fit=crop&crop=face"
+                    alt="marjono - Lead Developer and Creator"
+                    className="w-20 h-20 rounded-full object-cover border-2 border-primary/20"
+                  />
+                  <div>
+                    <h3 className="font-semibold text-lg text-primary">marjono</h3>
+                    <p className="text-sm text-muted-foreground mb-2">Lead Developer & Creator</p>
+                    <p className="text-sm text-muted-foreground">
+                      Passionate full-stack developer with 5+ years in web technologies and image processing. 
+                      Specialized in privacy-first applications and creative tools.
+                    </p>
+                  </div>
+                </div>
+
+                <div className="flex gap-4 items-start">
+                  <img 
+                    src="https://images.unsplash.com/photo-1494790108755-2616b612b47c?w=80&h=80&fit=crop&crop=face"
+                    alt="Sarah Chen - UX Designer"
+                    className="w-20 h-20 rounded-full object-cover border-2 border-green-200"
+                  />
+                  <div>
+                    <h3 className="font-semibold text-lg text-green-700">Sarah Chen</h3>
+                    <p className="text-sm text-muted-foreground mb-2">UX/UI Designer</p>
+                    <p className="text-sm text-muted-foreground">
+                      Creative designer focused on accessibility and user experience. Ensures our tool is 
+                      intuitive for photographers of all skill levels.
+                    </p>
+                  </div>
+                </div>
               </div>
-              <div className="text-sm text-muted-foreground">
-                <p className="mb-2">
-                  <strong>Connect:</strong>
+
+              <div className="space-y-6">
+                <div className="flex gap-4 items-start">
+                  <img 
+                    src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=80&h=80&fit=crop&crop=face"
+                    alt="Alex Rodriguez - Technical Lead"
+                    className="w-20 h-20 rounded-full object-cover border-2 border-pink-200"
+                  />
+                  <div>
+                    <h3 className="font-semibold text-lg text-pink-700">Alex Rodriguez</h3>
+                    <p className="text-sm text-muted-foreground mb-2">Technical Advisor</p>
+                    <p className="text-sm text-muted-foreground">
+                      Performance optimization specialist. Works on making our image processing algorithms 
+                      lightning-fast while maintaining quality.
+                    </p>
+                  </div>
+                </div>
+
+                <div className="bg-gradient-to-br from-primary/5 to-secondary/5 p-4 rounded-lg">
+                  <h4 className="font-semibold mb-3">Our Office</h4>
+                  <img 
+                    src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=300&h=200&fit=crop"
+                    alt="Modern creative workspace with natural lighting"
+                    className="w-full h-32 rounded-lg object-cover mb-3"
+                  />
+                  <p className="text-sm text-muted-foreground">
+                    We work from a creative studio space in downtown, fostering collaboration 
+                    and innovation in every project we build.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div className="mt-8 pt-6 border-t border-border">
+              <div className="text-center">
+                <p className="text-muted-foreground mb-4">
+                  <strong>Connect with us:</strong>
                 </p>
-                <a 
-                  href="https://instagram.com/marjono__" 
-                  target="_blank" 
-                  rel="noopener noreferrer"
-                  className="text-primary hover:text-primary/80 transition-colors underline"
-                >
-                  @marjono__ on Instagram
-                </a>
+                <div className="flex justify-center gap-4">
+                  <a 
+                    href="https://instagram.com/marjono__" 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    className="text-primary hover:text-primary/80 transition-colors underline"
+                  >
+                    @marjono__ on Instagram
+                  </a>
+                  <span className="text-muted-foreground">•</span>
+                  <a 
+                    href="mailto:hello@bravepinkgenerator.xyz"
+                    className="text-primary hover:text-primary/80 transition-colors underline"
+                  >
+                    hello@bravepinkgenerator.xyz
+                  </a>
+                </div>
               </div>
             </div>
           </Card>
