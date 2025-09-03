@@ -80,23 +80,51 @@ const Blog = () => {
           {/* Featured Post */}
           {blogPosts.filter(post => post.featured).map((post) => (
             <Card key={post.id} className="p-6 sm:p-8 border-primary/20 bg-gradient-to-br from-primary/5 to-secondary/5">
-              <div className="flex items-center gap-2 mb-4">
-                <span className="px-3 py-1 bg-primary text-primary-foreground text-xs font-medium rounded-full">
-                  Featured
-                </span>
-                <span className="text-xs text-muted-foreground">Latest Post</span>
+              <div className="grid lg:grid-cols-3 gap-6 mb-6">
+                <div className="lg:col-span-2">
+                  <div className="flex items-center gap-2 mb-4">
+                    <span className="px-3 py-1 bg-primary text-primary-foreground text-xs font-medium rounded-full">
+                      Featured
+                    </span>
+                    <span className="text-xs text-muted-foreground">Latest Post</span>
+                  </div>
+                  
+                  <h2 className="text-2xl sm:text-3xl font-bold mb-4 leading-tight">
+                    <Link 
+                      to={`/blog/${post.id}`}
+                      className="hover:text-primary transition-colors"
+                    >
+                      {post.title}
+                    </Link>
+                  </h2>
+                  
+                  <p className="text-muted-foreground mb-4 leading-relaxed">
+                    {post.excerpt}
+                  </p>
+                </div>
+                
+                <div className="flex flex-col gap-4">
+                  <img 
+                    src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=400&h=250&fit=crop&crop=center"
+                    alt="Professional photography setup with cameras and lighting equipment"
+                    className="w-full h-40 rounded-lg object-cover"
+                  />
+                  <div className="grid grid-cols-2 gap-2">
+                    <img 
+                      src="https://images.unsplash.com/photo-1542744094-24638eff58bb?w=200&h=120&fit=crop"
+                      alt="Colorful duotone photo effect example"
+                      className="w-full h-20 rounded object-cover"
+                    />
+                    <img 
+                      src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=200&h=120&fit=crop"
+                      alt="Portrait photography with artistic lighting"
+                      className="w-full h-20 rounded object-cover"
+                    />
+                  </div>
+                </div>
               </div>
               
-              <h2 className="text-2xl sm:text-3xl font-bold mb-4 leading-tight">
-                <Link 
-                  to={`/blog/${post.id}`}
-                  className="hover:text-primary transition-colors"
-                >
-                  {post.title}
-                </Link>
-              </h2>
-              
-              <p className="text-muted-foreground mb-6 leading-relaxed">
+              <p className="text-muted-foreground mb-6 leading-relaxed lg:hidden">
                 {post.excerpt}
               </p>
               
@@ -140,20 +168,36 @@ const Blog = () => {
           <div>
             <h2 className="text-2xl font-bold mb-6">Recent Articles</h2>
             <div className="grid md:grid-cols-2 gap-6">
-              {blogPosts.filter(post => !post.featured).map((post) => (
-                <Card key={post.id} className="p-6 hover:border-primary/30 transition-colors group">
-                  <h3 className="text-xl font-semibold mb-3 leading-tight">
-                    <Link 
-                      to={`/blog/${post.id}`}
-                      className="group-hover:text-primary transition-colors"
-                    >
-                      {post.title}
-                    </Link>
-                  </h3>
-                  
-                  <p className="text-muted-foreground mb-4 leading-relaxed">
-                    {post.excerpt}
-                  </p>
+              {blogPosts.filter(post => !post.featured).map((post, index) => {
+                const postImages = [
+                  "https://images.unsplash.com/photo-1551698618-1dfe5d97d256?w=300&h=200&fit=crop", // Privacy/security theme
+                  "https://images.unsplash.com/photo-1541701494587-cb58502866ab?w=300&h=200&fit=crop", // Color theory/design
+                  "https://images.unsplash.com/photo-1512428813834-c702c7702b65?w=300&h=200&fit=crop", // Mobile photography
+                  "https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=300&h=200&fit=crop"  // Social media
+                ];
+                
+                return (
+                  <Card key={post.id} className="p-6 hover:border-primary/30 transition-colors group overflow-hidden">
+                    <div className="mb-4">
+                      <img 
+                        src={postImages[index] || postImages[0]}
+                        alt={`Visual representation of ${post.title}`}
+                        className="w-full h-40 rounded-lg object-cover group-hover:scale-105 transition-transform duration-300"
+                      />
+                    </div>
+                    
+                    <h3 className="text-xl font-semibold mb-3 leading-tight">
+                      <Link 
+                        to={`/blog/${post.id}`}
+                        className="group-hover:text-primary transition-colors"
+                      >
+                        {post.title}
+                      </Link>
+                    </h3>
+                    
+                    <p className="text-muted-foreground mb-4 leading-relaxed">
+                      {post.excerpt}
+                    </p>
                   
                   <div className="flex flex-wrap items-center gap-3 mb-4 text-sm text-muted-foreground">
                     <div className="flex items-center gap-1">
@@ -192,7 +236,8 @@ const Blog = () => {
                     </Link>
                   </Button>
                 </Card>
-              ))}
+                );
+              })}
             </div>
           </div>
 
