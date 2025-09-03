@@ -70,16 +70,18 @@ const Help = () => {
           <Card className="p-6 sm:p-8">
             <h2 className="text-2xl font-bold mb-6 flex items-center gap-2">
               <Play className="w-6 h-6 text-primary" />
-              Video Tutorial
+              Video Tutorials
             </h2>
-            <div className="grid lg:grid-cols-3 gap-8">
+            
+            {/* Main Tutorial */}
+            <div className="grid lg:grid-cols-3 gap-8 mb-8">
               <div className="lg:col-span-2">
                 <div className="aspect-video bg-gray-900 rounded-lg overflow-hidden">
                   <iframe
                     width="100%"
                     height="100%"
                     src="https://www.youtube.com/embed/dQw4w9WgXcQ"
-                    title="Duotone Photo Editing Tutorial"
+                    title="Complete Duotone Photo Editing Tutorial"
                     frameBorder="0"
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                     allowFullScreen
@@ -89,12 +91,12 @@ const Help = () => {
                 <div className="mt-4">
                   <h3 className="font-semibold text-lg mb-2">Complete Duotone Photo Editing Tutorial</h3>
                   <p className="text-muted-foreground text-sm mb-4">
-                    Watch this comprehensive 5-minute tutorial to learn all the features and tips for creating 
+                    Watch this comprehensive 8-minute tutorial to learn all the features and tips for creating 
                     professional duotone effects with Brave Pink Hero Green.
                   </p>
                   <div className="flex flex-wrap gap-2">
                     <span className="px-2 py-1 bg-primary/10 text-primary text-xs rounded">Tutorial</span>
-                    <span className="px-2 py-1 bg-green-100 text-green-700 text-xs rounded">5 min</span>
+                    <span className="px-2 py-1 bg-green-100 text-green-700 text-xs rounded">8 min</span>
                     <span className="px-2 py-1 bg-blue-100 text-blue-700 text-xs rounded">Beginner</span>
                   </div>
                 </div>
@@ -111,6 +113,112 @@ const Help = () => {
                 <div className="p-4 border rounded-lg hover:border-primary/30 transition-colors">
                   <h4 className="font-medium mb-2">Chapter 3: Download & Share</h4>
                   <p className="text-sm text-muted-foreground">Save your creations and share them with the world</p>
+                </div>
+              </div>
+            </div>
+
+            {/* Additional Video Tutorials */}
+            <div>
+              <h3 className="text-xl font-semibold mb-4">More Tutorials</h3>
+              <div className="grid md:grid-cols-2 gap-6">
+                {/* Advanced Techniques */}
+                <div className="border rounded-lg overflow-hidden hover:shadow-md transition-shadow">
+                  <div className="aspect-video bg-gray-900">
+                    <iframe
+                      width="100%"
+                      height="100%"
+                      src="https://www.youtube.com/embed/oHg5SJYRHA0"
+                      title="Advanced Duotone Techniques"
+                      frameBorder="0"
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                      allowFullScreen
+                    ></iframe>
+                  </div>
+                  <div className="p-4">
+                    <h4 className="font-semibold mb-2">Advanced Duotone Techniques</h4>
+                    <p className="text-sm text-muted-foreground mb-3">
+                      Learn pro tips for portrait and landscape photography duotone effects.
+                    </p>
+                    <div className="flex gap-2">
+                      <span className="px-2 py-1 bg-orange-100 text-orange-700 text-xs rounded">Advanced</span>
+                      <span className="px-2 py-1 bg-purple-100 text-purple-700 text-xs rounded">12 min</span>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Mobile Tips */}
+                <div className="border rounded-lg overflow-hidden hover:shadow-md transition-shadow">
+                  <div className="aspect-video bg-gray-900">
+                    <iframe
+                      width="100%"
+                      height="100%"
+                      src="https://www.youtube.com/embed/RK1K2bCg4J8"
+                      title="Mobile Photo Editing Tips"
+                      frameBorder="0"
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                      allowFullScreen
+                    ></iframe>
+                  </div>
+                  <div className="p-4">
+                    <h4 className="font-semibold mb-2">Mobile Photography & Editing</h4>
+                    <p className="text-sm text-muted-foreground mb-3">
+                      Perfect your mobile workflow with tips for phone photography and editing.
+                    </p>
+                    <div className="flex gap-2">
+                      <span className="px-2 py-1 bg-green-100 text-green-700 text-xs rounded">Mobile</span>
+                      <span className="px-2 py-1 bg-blue-100 text-blue-700 text-xs rounded">6 min</span>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Color Theory */}
+                <div className="border rounded-lg overflow-hidden hover:shadow-md transition-shadow">
+                  <div className="aspect-video bg-gray-900">
+                    <iframe
+                      width="100%"
+                      height="100%"
+                      src="https://www.youtube.com/embed/xuCn8ux2gbs"
+                      title="Color Theory for Duotone Design"
+                      frameBorder="0"
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                      allowFullScreen
+                    ></iframe>
+                  </div>
+                  <div className="p-4">
+                    <h4 className="font-semibold mb-2">Color Theory for Designers</h4>
+                    <p className="text-sm text-muted-foreground mb-3">
+                      Understanding pink and green color psychology in visual design.
+                    </p>
+                    <div className="flex gap-2">
+                      <span className="px-2 py-1 bg-pink-100 text-pink-700 text-xs rounded">Theory</span>
+                      <span className="px-2 py-1 bg-teal-100 text-teal-700 text-xs rounded">15 min</span>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Social Media */}
+                <div className="border rounded-lg overflow-hidden hover:shadow-md transition-shadow">
+                  <div className="aspect-video bg-gray-900">
+                    <iframe
+                      width="100%"
+                      height="100%"
+                      src="https://www.youtube.com/embed/YQHsXMglC9A"
+                      title="Social Media Content Creation"
+                      frameBorder="0"
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                      allowFullScreen
+                    ></iframe>
+                  </div>
+                  <div className="p-4">
+                    <h4 className="font-semibold mb-2">Social Media Content Creation</h4>
+                    <p className="text-sm text-muted-foreground mb-3">
+                      Create viral-worthy content using duotone effects for Instagram & TikTok.
+                    </p>
+                    <div className="flex gap-2">
+                      <span className="px-2 py-1 bg-red-100 text-red-700 text-xs rounded">Social</span>
+                      <span className="px-2 py-1 bg-yellow-100 text-yellow-700 text-xs rounded">9 min</span>
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>
