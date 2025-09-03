@@ -9,7 +9,7 @@ import { ColorToggle } from "@/components/ColorToggle";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
-import { Menu, X, Info, Mail, Shield, FileText, BookOpen } from "lucide-react";
+import { Menu, X, Info, Mail, Shield, FileText, BookOpen, HelpCircle } from "lucide-react";
 
 interface ProcessedImage {
   url: string;
@@ -139,6 +139,13 @@ const Index = () => {
                 <Shield className="w-4 h-4" />
                 Privacy
               </Link>
+              <Link 
+                to="/help" 
+                className="text-muted-foreground hover:text-foreground transition-colors flex items-center gap-2"
+              >
+                <HelpCircle className="w-4 h-4" />
+                Help
+              </Link>
             </div>
 
             {/* Mobile Menu Button */}
@@ -194,6 +201,14 @@ const Index = () => {
               >
                 <FileText className="w-4 h-4" />
                 Terms
+              </Link>
+              <Link 
+                to="/help" 
+                className="flex items-center gap-3 px-2 py-2 text-muted-foreground hover:text-foreground transition-colors"
+                onClick={() => setIsMobileMenuOpen(false)}
+              >
+                <HelpCircle className="w-4 h-4" />
+                Help
               </Link>
             </div>
           )}

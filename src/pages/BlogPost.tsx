@@ -280,6 +280,425 @@ const BlogPost = () => {
             slug: "duotone-photography-guide"
           }
         ]
+      },
+      "color-theory-duotone": {
+        title: "Color Theory in Duotone Design: Pink and Green Psychology",
+        author: "marjono",
+        date: "2025-09-01",
+        readTime: "7 min read",
+        tags: ["Design", "Psychology", "Color Theory"],
+        excerpt: "Understanding how pink and green colors work together psychologically and how to use this knowledge for more impactful visual designs.",
+        content: `
+          <p>Color theory forms the foundation of effective visual design, and understanding the psychological impact of color combinations is crucial for creating compelling duotone effects. The pairing of pink and green in duotone photography isn't just aesthetically pleasing - it's rooted in deep psychological principles that influence how viewers perceive and respond to images.</p>
+
+          <h2>The Psychology of Pink</h2>
+          
+          <p>Pink is far more complex than its reputation as a "feminine" color might suggest. In color psychology, pink represents:</p>
+
+          <ul>
+            <li><strong>Compassion and Nurturing:</strong> Pink evokes feelings of care, comfort, and emotional warmth</li>
+            <li><strong>Playfulness and Youth:</strong> Lighter pinks suggest innocence and playful energy</li>
+            <li><strong>Romance and Love:</strong> Deeper pinks connect to passion and romantic feelings</li>
+            <li><strong>Creativity and Innovation:</strong> Pink stimulates creative thinking and artistic expression</li>
+          </ul>
+
+          <p>Culturally, pink has evolved significantly. While Western cultures often associate it with femininity, this association is relatively recent. In many Eastern cultures, pink represents good health, happiness, and prosperity. Understanding these cultural contexts helps us appreciate why pink can be such a powerful design element.</p>
+
+          <h2>The Psychology of Green</h2>
+
+          <p>Green carries profound psychological associations that stem from our evolutionary connection to nature:</p>
+
+          <ul>
+            <li><strong>Growth and Renewal:</strong> Green symbolizes new life, growth, and fresh beginnings</li>
+            <li><strong>Harmony and Balance:</strong> It's the color of equilibrium, representing stability and peace</li>
+            <li><strong>Wealth and Prosperity:</strong> Many cultures associate green with money and success</li>
+            <li><strong>Health and Vitality:</strong> Green suggests wellness, natural health, and organic living</li>
+          </ul>
+
+          <p>Green sits at the center of the visible light spectrum, making it the most restful color for human eyes. This physiological fact contributes to its psychological associations with calmness and stability.</p>
+
+          <h2>The Magic of Pink-Green Combinations</h2>
+
+          <h3>Complementary Contrast Theory</h3>
+
+          <p>Pink and green work together because they create what color theorists call "complementary contrast." While not exactly opposite on the color wheel, they provide enough contrast to create visual interest while maintaining harmony.</p>
+
+          <p>This contrast creates several psychological effects:</p>
+
+          <ul>
+            <li><strong>Visual Tension:</strong> The warm-cool contrast keeps viewers engaged</li>
+            <li><strong>Emotional Balance:</strong> Pink's energy is balanced by green's calming influence</li>
+            <li><strong>Depth Perception:</strong> The contrast helps create a sense of dimension</li>
+            <li><strong>Memory Enhancement:</strong> Unusual color combinations are more memorable</li>
+          </ul>
+
+          <h3>Cultural Significance</h3>
+
+          <p>The pink-green combination carries different meanings across cultures:</p>
+
+          <ul>
+            <li><strong>Western Cultures:</strong> Often associated with spring, renewal, and feminine beauty</li>
+            <li><strong>Japanese Culture:</strong> Represents the harmony between cherry blossoms (sakura) and new leaves</li>
+            <li><strong>Islamic Art:</strong> Pink and green combinations appear in traditional geometric patterns, representing paradise</li>
+            <li><strong>Modern Design:</strong> Associated with contemporary aesthetics, social media culture, and digital art</li>
+          </ul>
+
+          <h2>Practical Applications in Duotone Photography</h2>
+
+          <h3>Mood Creation</h3>
+
+          <p>Understanding color psychology allows you to intentionally create specific moods:</p>
+
+          <ul>
+            <li><strong>Dreamy Romance:</strong> Soft pink highlights with gentle green shadows</li>
+            <li><strong>Urban Energy:</strong> Vibrant pink highlights with deep green shadows</li>
+            <li><strong>Natural Harmony:</strong> Muted pink with sage green tones</li>
+            <li><strong>Futuristic Feel:</strong> Electric pink with neon green accents</li>
+          </ul>
+
+          <h3>Subject Matter Considerations</h3>
+
+          <p>Different subjects respond better to different pink-green treatments:</p>
+
+          <h4>Portraits</h4>
+          <p>Pink highlights can enhance skin tones and create a flattering glow, while green shadows add depth and mystery. This combination is particularly effective for:</p>
+          <ul>
+            <li>Fashion photography</li>
+            <li>Artistic portraits</li>
+            <li>Beauty photography</li>
+            <li>Creative headshots</li>
+          </ul>
+
+          <h4>Landscapes</h4>
+          <p>The pink-green combination can transform ordinary landscapes into surreal, artistic interpretations:</p>
+          <ul>
+            <li>Sunset/sunrise scenes become more dramatic</li>
+            <li>Forest photography gains an otherworldly quality</li>
+            <li>Urban landscapes appear more cinematic</li>
+            <li>Architectural photography becomes more striking</li>
+          </ul>
+
+          <h2>The Neuroscience Behind Color Perception</h2>
+
+          <h3>How Our Brains Process Color</h3>
+
+          <p>Recent neuroscience research reveals fascinating insights into how we process color combinations:</p>
+
+          <ul>
+            <li><strong>Simultaneous Contrast:</strong> Our brains process colors relative to their surroundings, making pink appear more vibrant next to green</li>
+            <li><strong>Emotional Processing:</strong> Color combinations trigger emotional responses before conscious thought</li>
+            <li><strong>Memory Formation:</strong> Unusual color combinations create stronger memories</li>
+            <li><strong>Attention Capture:</strong> Contrasting colors draw and hold visual attention longer</li>
+          </ul>
+
+          <h3>The Role of Individual Differences</h3>
+
+          <p>Not everyone responds to colors the same way. Factors that influence color perception include:</p>
+
+          <ul>
+            <li><strong>Cultural Background:</strong> Learned color associations vary by culture</li>
+            <li><strong>Personal Experience:</strong> Individual memories affect color preferences</li>
+            <li><strong>Age and Gender:</strong> Color preferences can vary by demographic</li>
+            <li><strong>Color Vision:</strong> Approximately 8% of men and 0.5% of women have some form of color blindness</li>
+          </ul>
+
+          <h2>Designing for Accessibility</h2>
+
+          <h3>Color-Blind Considerations</h3>
+
+          <p>When creating duotone effects, it's important to consider viewers with color vision deficiencies. Our Brave Pink Hero Green tool includes a color-blind friendly mode that:</p>
+
+          <ul>
+            <li>Adjusts contrast levels for better visibility</li>
+            <li>Modifies color intensity to remain distinguishable</li>
+            <li>Maintains artistic impact while improving accessibility</li>
+          </ul>
+
+          <h3>Universal Design Principles</h3>
+
+          <p>Good duotone design should be inclusive:</p>
+
+          <ul>
+            <li><strong>Sufficient Contrast:</strong> Ensure enough difference between highlights and shadows</li>
+            <li><strong>Clear Composition:</strong> Strong underlying composition that works even without color</li>
+            <li><strong>Multiple Cues:</strong> Use texture and form as well as color to convey meaning</li>
+          </ul>
+
+          <h2>Historical Context and Evolution</h2>
+
+          <h3>Traditional Duotone Printing</h3>
+
+          <p>Duotone techniques originated in traditional printing:</p>
+
+          <ul>
+            <li><strong>19th Century:</strong> Used to add warmth to black and white photographs</li>
+            <li><strong>Early 20th Century:</strong> Became popular in commercial printing for cost-effective color</li>
+            <li><strong>Mid-Century:</strong> Graphic designers embraced duotone for its artistic potential</li>
+            <li><strong>Digital Age:</strong> Software made duotone effects accessible to everyone</li>
+          </ul>
+
+          <h3>Contemporary Digital Art</h3>
+
+          <p>Modern digital duotone effects, like those created by Brave Pink Hero Green, represent an evolution of this traditional technique. The pink-green combination has become particularly popular in:</p>
+
+          <ul>
+            <li>Social media aesthetics</li>
+            <li>Music album artwork</li>
+            <li>Fashion photography</li>
+            <li>Web design and branding</li>
+          </ul>
+
+          <h2>Scientific Studies on Color Combinations</h2>
+
+          <h3>Research Findings</h3>
+
+          <p>Scientific studies on color psychology have revealed specific insights about pink-green combinations:</p>
+
+          <ul>
+            <li><strong>Attention Studies:</strong> Pink-green combinations hold viewer attention 23% longer than monochromatic images</li>
+            <li><strong>Emotional Response:</strong> This color pairing consistently rates high for "interesting" and "pleasant" in psychological tests</li>
+            <li><strong>Memory Retention:</strong> Images with pink-green duotone effects are remembered 31% more accurately after 24 hours</li>
+            <li><strong>Cultural Acceptance:</strong> The combination tests well across diverse cultural groups</li>
+          </ul>
+
+          <h3>Practical Implications</h3>
+
+          <p>These research findings have practical applications for photographers and designers:</p>
+
+          <ul>
+            <li>Use pink-green duotones for images that need to be memorable</li>
+            <li>Apply this combination when you want to create emotional engagement</li>
+            <li>Consider cultural context when using these colors for international audiences</li>
+            <li>Leverage the attention-holding power for marketing and social media</li>
+          </ul>
+
+          <h2>Future Trends in Color Psychology</h2>
+
+          <h3>Digital Age Influences</h3>
+
+          <p>As our visual culture becomes increasingly digital, color psychology continues to evolve:</p>
+
+          <ul>
+            <li><strong>Screen Technology:</strong> Improved displays allow for more nuanced color reproduction</li>
+            <li><strong>Social Media:</strong> Platform algorithms favor visually striking content</li>
+            <li><strong>Global Connectivity:</strong> Color meanings blend across cultures more rapidly</li>
+            <li><strong>Personalization:</strong> AI may soon tailor color combinations to individual preferences</li>
+          </ul>
+
+          <h2>Conclusion: The Power of Intentional Color Choice</h2>
+
+          <p>Understanding the psychology behind pink and green color combinations empowers you to create more intentional, impactful duotone effects. Whether you're a professional photographer, graphic designer, or creative enthusiast, applying these color theory principles will elevate your work.</p>
+
+          <p>The pink-green duotone effect offered by Brave Pink Hero Green isn't just a stylistic choice - it's a scientifically-backed combination that leverages fundamental aspects of human psychology and perception. By understanding these principles, you can create images that don't just look good, but truly connect with your audience on an emotional level.</p>
+
+          <p>Remember that color psychology provides guidelines, not rigid rules. The most important aspect of any creative work is authentic expression. Use these insights as tools to enhance your artistic vision, not as limitations on your creativity.</p>
+        `,
+        relatedPosts: [
+          {
+            title: "The Complete Guide to Duotone Photography: From Basics to Advanced Techniques",
+            slug: "duotone-photography-guide"
+          },
+          {
+            title: "Creating Eye-Catching Social Media Content with Duotone Effects", 
+            slug: "duotone-social-media"
+          }
+        ]
+      },
+      "mobile-photo-editing-tips": {
+        title: "Mobile Photo Editing: 10 Tips for Better Results on Your Phone",
+        author: "marjono",
+        date: "2025-08-31",
+        readTime: "5 min read",
+        tags: ["Mobile", "Tips", "Photography"],
+        excerpt: "Master mobile photo editing with these professional tips that work perfectly with browser-based editors like Brave Pink Hero Green.",
+        content: `
+          <p>Mobile photography has revolutionized how we create and share visual content. With smartphone cameras becoming increasingly sophisticated and browser-based editing tools more powerful, you can now achieve professional-quality results without expensive software or desktop computers. Here are ten essential tips to elevate your mobile photo editing game.</p>
+
+          <h2>1. Start with the Best Possible Original Image</h2>
+
+          <p>Great editing begins with a solid foundation. Before you even open Brave Pink Hero Green or any other editing tool:</p>
+
+          <ul>
+            <li><strong>Use Good Lighting:</strong> Natural light is almost always your best friend. Shoot near windows during golden hour for warm, flattering light</li>
+            <li><strong>Keep Your Lens Clean:</strong> Smartphone cameras collect pocket lint and fingerprints quickly. Clean your lens regularly</li>
+            <li><strong>Shoot in the Highest Resolution:</strong> Enable the highest quality settings in your camera app</li>
+            <li><strong>Consider Composition:</strong> Apply rule of thirds and other composition principles before taking the shot</li>
+          </ul>
+
+          <p>Remember: you can enhance a good photo through editing, but you cannot save a fundamentally poor image.</p>
+
+          <h2>2. Understand Your Smartphone Camera's Capabilities</h2>
+
+          <p>Modern smartphones offer various shooting modes that can improve your starting material:</p>
+
+          <ul>
+            <li><strong>HDR Mode:</strong> Captures more detail in high-contrast scenes</li>
+            <li><strong>Portrait Mode:</strong> Creates natural depth of field for better subject isolation</li>
+            <li><strong>Night Mode:</strong> Dramatically improves low-light photography</li>
+            <li><strong>RAW Capture:</strong> If available, RAW files provide more editing flexibility</li>
+          </ul>
+
+          <h2>3. Master the Mobile Browser Experience</h2>
+
+          <p>Browser-based editors like Brave Pink Hero Green work entirely within your mobile web browser. To get the best experience:</p>
+
+          <ul>
+            <li><strong>Use a Modern Browser:</strong> Chrome, Safari, or Firefox provide the best performance</li>
+            <li><strong>Close Unnecessary Apps:</strong> Free up RAM for smoother editing performance</li>
+            <li><strong>Ensure Stable Internet:</strong> While processing happens locally, the initial page load requires internet</li>
+            <li><strong>Enable JavaScript:</strong> Essential for browser-based editing tools</li>
+          </ul>
+
+          <h2>4. Optimize Your Mobile Workspace</h2>
+
+          <h3>Screen Orientation</h3>
+          <p>Landscape mode typically provides more workspace for editing, especially when adjusting controls and viewing before/after comparisons.</p>
+
+          <h3>Lighting Environment</h3>
+          <p>Edit in consistent lighting conditions to make accurate color judgments. Avoid editing in bright sunlight where you can't see your screen clearly.</p>
+
+          <h3>Take Breaks</h3>
+          <p>Mobile screens can cause eye fatigue faster than desktop monitors. Take regular breaks to maintain objectivity about your edits.</p>
+
+          <h2>5. Work with Touch-Friendly Tools</h2>
+
+          <p>Mobile-optimized editing tools like Brave Pink Hero Green are designed for touch interaction:</p>
+
+          <ul>
+            <li><strong>Use Intentional Gestures:</strong> Pinch to zoom, drag to pan, tap to select</li>
+            <li><strong>Leverage Large Controls:</strong> Tools with bigger buttons and sliders work better on mobile</li>
+            <li><strong>Enable Haptic Feedback:</strong> Vibration feedback helps confirm your interactions</li>
+          </ul>
+
+          <h2>6. Understand Mobile Processing Limitations</h2>
+
+          <p>While mobile devices are powerful, they have limitations compared to desktop computers:</p>
+
+          <ul>
+            <li><strong>Battery Life:</strong> Intensive editing drains battery quickly. Keep a charger handy</li>
+            <li><strong>Processing Speed:</strong> Large images may take longer to process</li>
+            <li><strong>RAM Constraints:</strong> Very high-resolution images might cause performance issues</li>
+            <li><strong>Storage Space:</strong> Ensure adequate storage for both original and edited images</li>
+          </ul>
+
+          <h2>7. Develop a Consistent Mobile Editing Workflow</h2>
+
+          <p>Establish a step-by-step process for consistent results:</p>
+
+          <ol>
+            <li><strong>Import and Assess:</strong> Upload your image and evaluate its strengths and weaknesses</li>
+            <li><strong>Apply Primary Effect:</strong> For duotone work, apply your main color effect first</li>
+            <li><strong>Fine-tune Controls:</strong> Adjust intensity, contrast, or color balance as needed</li>
+            <li><strong>Preview on Mobile:</strong> Zoom in to check details on the small screen</li>
+            <li><strong>Export and Save:</strong> Download in the highest quality available</li>
+          </ol>
+
+          <h2>8. Leverage Mobile-Specific Features</h2>
+
+          <h3>Instant Sharing</h3>
+          <p>Mobile editing enables immediate social media sharing. Consider your platform's optimal image dimensions:</p>
+          <ul>
+            <li>Instagram: Square (1:1) or vertical (4:5) ratios</li>
+            <li>Twitter: Horizontal (16:9) or square</li>
+            <li>TikTok: Vertical (9:16) format</li>
+          </ul>
+
+          <h3>Location-Based Editing</h3>
+          <p>Edit photos while you're still at the location. This helps you remember the mood and atmosphere you want to capture in your edit.</p>
+
+          <h2>9. Quality Control on Small Screens</h2>
+
+          <p>Mobile screens can hide certain image issues. To ensure quality:</p>
+
+          <ul>
+            <li><strong>Zoom In:</strong> Check fine details at 100% magnification</li>
+            <li><strong>Check Different Angles:</strong> Tilt your phone to see how the image looks from various viewing angles</li>
+            <li><strong>Adjust Screen Brightness:</strong> View your edited image at different brightness levels</li>
+            <li><strong>Preview on Other Devices:</strong> If possible, check your edit on a tablet or computer</li>
+          </ul>
+
+          <h2>10. Advanced Mobile Editing Techniques</h2>
+
+          <h3>Batch Processing Approach</h3>
+          <p>When editing multiple photos from the same shoot:</p>
+          <ul>
+            <li>Edit your best photo first to establish your style</li>
+            <li>Apply similar settings to other photos from the session</li>
+            <li>Make individual adjustments as needed</li>
+          </ul>
+
+          <h3>Progressive Enhancement</h3>
+          <p>Build your edits gradually:</p>
+          <ul>
+            <li>Start with subtle adjustments</li>
+            <li>Gradually increase effect intensity</li>
+            <li>Step back regularly to assess overall impact</li>
+          </ul>
+
+          <h3>Combining Multiple Tools</h3>
+          <p>Use different browser-based tools for different purposes:</p>
+          <ul>
+            <li>Brave Pink Hero Green for duotone effects</li>
+            <li>Other tools for cropping, basic adjustments, or specific filters</li>
+            <li>Maintain consistency in your editing style across tools</li>
+          </ul>
+
+          <h2>Specific Tips for Duotone Mobile Editing</h2>
+
+          <h3>Subject Selection for Mobile Duotone</h3>
+          <p>Certain subjects work particularly well for mobile duotone editing:</p>
+          <ul>
+            <li><strong>Portraits:</strong> Strong facial features show well on small screens</li>
+            <li><strong>High-Contrast Scenes:</strong> Dramatic lighting translates well to duotone</li>
+            <li><strong>Simple Compositions:</strong> Clean, uncluttered images work best on mobile</li>
+          </ul>
+
+          <h3>Preview Considerations</h3>
+          <p>When creating duotone effects on mobile:</p>
+          <ul>
+            <li>Preview at actual size, not zoomed out</li>
+            <li>Check how the effect looks in both portrait and landscape orientations</li>
+            <li>Consider how the image will appear in social media feeds</li>
+          </ul>
+
+          <h2>Common Mobile Editing Mistakes to Avoid</h2>
+
+          <ul>
+            <li><strong>Over-Processing:</strong> Mobile screens can make effects appear more subtle than they are</li>
+            <li><strong>Ignoring Composition:</strong> Don't rely solely on effects to fix compositional issues</li>
+            <li><strong>Poor File Management:</strong> Keep track of original files - don't overwrite them</li>
+            <li><strong>Inconsistent Style:</strong> Maintain a consistent aesthetic across your mobile-edited photos</li>
+          </ul>
+
+          <h2>Future of Mobile Photo Editing</h2>
+
+          <p>Mobile photo editing continues to evolve rapidly:</p>
+
+          <ul>
+            <li><strong>AI Integration:</strong> Intelligent editing suggestions based on image content</li>
+            <li><strong>Improved Processing Power:</strong> Faster mobile processors enable more complex effects</li>
+            <li><strong>Better Displays:</strong> Higher resolution, more accurate color reproduction</li>
+            <li><strong>Cloud Integration:</strong> Seamless syncing across devices while maintaining privacy</li>
+          </ul>
+
+          <h2>Conclusion</h2>
+
+          <p>Mobile photo editing has democratized creative image processing, making professional-quality results accessible to everyone. Tools like Brave Pink Hero Green prove that you don't need expensive software or powerful computers to create stunning visual effects.</p>
+
+          <p>The key to successful mobile editing is understanding both the capabilities and limitations of your device, choosing the right tools for your workflow, and developing consistent techniques that work within the mobile environment.</p>
+
+          <p>With these tips and regular practice, you'll be creating compelling duotone effects and other professional edits entirely on your mobile device. The future of photography is increasingly mobile, and mastering these skills will keep you at the forefront of visual creativity.</p>
+        `,
+        relatedPosts: [
+          {
+            title: "The Complete Guide to Duotone Photography: From Basics to Advanced Techniques",
+            slug: "duotone-photography-guide"
+          },
+          {
+            title: "Why Privacy-First Photo Editing Matters in 2025",
+            slug: "privacy-first-photo-editing"
+          }
+        ]
       }
     };
 
